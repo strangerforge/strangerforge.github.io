@@ -36,7 +36,7 @@ const COPY = {
     p5Title: "Autonomous AI signal radar and editorial briefings",
     p5Meta: "AI Günlük · GitHub Actions Cron · Static PWA · Platform hub",
     p5Desc:
-      "Automated 24/7 news pipeline monitoring global and Turkish AI releases, papers, and social discussions, extracting full articles into concise Turkish editorial briefings published to Vercel Edge.",
+      "Automated 24/7 news pipeline monitoring global and Turkish AI releases, papers, and social discussions, distilling full articles into a multi-view corporate editorial PWA (Daily Feed, Trends, Social Radar, and Historical Archive) on Vercel Edge.",
     standardsTitle: "Engineering standards",
     s1Title: "Local-first by default",
     s1Desc:
@@ -89,7 +89,7 @@ const COPY = {
     p5Title: "Otonom yapay zeka haber radarı ve editoryal özetler",
     p5Meta: "AI Günlük · GitHub Actions Cron · Statik PWA · Platform merkezi",
     p5Desc:
-      "Küresel ve Türkçe yapay zeka ekosistemini 7/24 tarayarak tam makaleleri okuyan, yoğun Türkçe özetlere dönüştüren ve Vercel Edge üzerinden yayınlayan tam otomatik haber hattı.",
+      "Küresel ve Türkçe yapay zeka ekosistemini 7/24 tarayarak tam makaleleri okuyan, Trendler, Sosyal Radar ve çok günlük Arşiv görünümleriyle kurumsal Türkçe özetler sunan Vercel Edge destekli otonom haber platformu.",
     standardsTitle: "Mühendislik standartları",
     s1Title: "Varsayılan olarak yerel-öncelikli",
     s1Desc:
