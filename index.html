@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stranger (@strangerforge) · Local-First Software &amp; AI Systems</title>
+    <meta
+      name="description"
+      content="Independent software builder creating zero-dependency Python and MCP agent tooling, offline-first PWAs, and autonomous AI workflows."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Stranger (@strangerforge) · Local-First Software &amp; AI Systems" />
+    <meta
+      property="og:description"
+      content="Zero-dependency Python and MCP agent memory, offline-first document &amp; mobile PWAs, and autonomous editorial pipelines."
+    />
+    <meta property="og:url" content="https://strangerforge.github.io/" />
+    <meta property="og:image" content="https://strangerforge.github.io/assets/social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stranger (@strangerforge)" />
+    <meta name="twitter:image" content="https://strangerforge.github.io/assets/social-preview.png" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Stranger home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-wordmark">Stranger</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#work" data-i18n="navWork">Projects</a>
+          <a href="#standards" data-i18n="navStandards">Standards</a>
+          <a href="https://github.com/strangerforge" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://pypi.org/project/engramkeep/" target="_blank" rel="noopener noreferrer">PyPI</a>
+        </nav>
+
+        <div class="header-controls">
+          <div class="segmented" role="group" aria-label="Language switch">
+            <button type="button" class="seg-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="seg-btn" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle color theme"
+            data-i18n-aria="themeToggleAria"
+          >
+            <span class="theme-icon" id="themeIcon" aria-hidden="true">☀</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <h1 id="heroTitle" data-i18n="heroTitle">Software that stays on your device.</h1>
+          <p class="hero-copy" data-i18n="heroCopy">
+            Zero-dependency AI agent tooling, offline-first web and mobile apps, and autonomous pipelines crafted by @strangerforge.
+          </p>
+          <div class="hero-action">
+            <a class="btn-primary" href="#work" data-i18n="heroCta">Explore open source</a>
+          </div>
+        </div>
+
+        <div class="container stage-wrap">
+          <div class="hero-stage">
+            <div class="stage-bar">
+              <div class="stage-tabs" role="tablist" aria-label="Featured previews">
+                <button type="button" role="tab" class="stage-tab is-active" data-stage="engramkeep" aria-selected="true">
+                  Engramkeep
+                </button>
+                <button type="button" role="tab" class="stage-tab" data-stage="docfix" aria-selected="false">
+                  DocFix
+                </button>
+                <button type="button" role="tab" class="stage-tab" data-stage="refik" aria-selected="false">
+                  Refik
+                </button>
+              </div>
+              <a class="stage-link" id="stageLink" href="https://github.com/strangerforge/engramkeep" target="_blank" rel="noopener noreferrer" data-i18n="stageOpen">
+                Open project ↗
+              </a>
+            </div>
+            <div class="stage-viewport">
+              <img
+                id="stageImage"
+                src="./assets/previews/engramkeep.webp"
+                alt="Engramkeep local-first Markdown memory dashboard"
+                width="1100"
+                height="682"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work" aria-labelledby="workTitle">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="workTitle" data-i18n="workTitle">Selected work</h2>
+            <div class="segmented" role="group" aria-label="Filter projects">
+              <button type="button" class="seg-btn is-active" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
+              <button type="button" class="seg-btn" data-filter="oss" aria-pressed="false" data-i18n="filterOss">Open source</button>
+              <button type="button" class="seg-btn" data-filter="hub" aria-pressed="false" data-i18n="filterHub">Release hubs</button>
+            </div>
+          </div>
+
+          <div class="project-list" id="projectList">
+            <article class="project-row" data-kind="oss">
+              <div class="project-copy">
+                <div class="project-identity">
+                  <img src="./assets/icons/engramkeep.png" width="44" height="44" alt="Engramkeep icon" />
+                  <div>
+                    <h3 data-i18n="p1Title">Shared memory for every AI coding agent</h3>
+                    <p class="project-meta" data-i18n="p1Meta">Engramkeep · Python stdlib · MCP Server · MIT</p>
+                  </div>
+                </div>
+                <p class="project-desc" data-i18n="p1Desc">
+                  Local-first Markdown memory and fix registry shared across ten coding agents with zero external dependencies. Includes BM25 bilingual search, budget-bounded context packing, SHA-256 audit chains, and a loopback dashboard.
+                </p>
+                <div class="project-links">
+                  <a class="link-primary" href="https://github.com/strangerforge/engramkeep" target="_blank" rel="noopener noreferrer" data-i18n="viewRepo">View repository ↗</a>
+                  <a class="link-secondary" href="https://pypi.org/project/engramkeep/" target="_blank" rel="noopener noreferrer">PyPI package</a>
+                </div>
+              </div>
+              <figure class="project-media">
+                <img src="./assets/previews/engramkeep.webp" alt="Engramkeep web dashboard preview" loading="lazy" />
+              </figure>
+            </article>
+
+            <article class="project-row" data-kind="oss">
+              <div class="project-copy">
+                <div class="project-identity">
+                  <img src="./assets/icons/docfix.png" width="44" height="44" alt="DocFix icon" />
+                  <div>
+                    <h3 data-i18n="p2Title">Private document scanning and Word or Excel conversion</h3>
+                    <p class="project-meta" data-i18n="p2Meta">DocFix · TypeScript · React 19 · WASM OCR · MIT</p>
+                  </div>
+                </div>
+                <p class="project-desc" data-i18n="p2Desc">
+                  Browser-based offline document studio for cleaning photographed pages, redacting verified PII, applying watermarks, and exporting editable Word (.docx), Excel (.xlsx), and multi-page PDF files with zero cloud uploads.
+                </p>
+                <div class="project-links">
+                  <a class="link-primary" href="https://docfix-studio.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="openLive">Open live app ↗</a>
+                  <a class="link-secondary" href="https://github.com/strangerforge/docfix" target="_blank" rel="noopener noreferrer" data-i18n="sourceCode">Source code</a>
+                </div>
+              </div>
+              <figure class="project-media">
+                <img src="./assets/previews/docfix.webp" alt="DocFix offline OCR and document studio preview" loading="lazy" />
+              </figure>
+            </article>
+
+            <article class="project-row" data-kind="oss">
+              <div class="project-copy">
+                <div class="project-identity">
+                  <img src="./assets/icons/refik.png" width="44" height="44" alt="Refik icon" />
+                  <div>
+                    <h3 data-i18n="p3Title">Offline Hajj and Umrah pilgrimage guidance</h3>
+                    <p class="project-meta" data-i18n="p3Meta">Refik · TypeScript · Capacitor Android · PWA · MIT</p>
+                  </div>
+                </div>
+                <p class="project-desc" data-i18n="p3Desc">
+                  Free, ad-free installable PWA and signed Android APK featuring step-by-step guides across four madhhabs, GPS and step-counter Tawaf tracking, full offline Quran, embedded Arabic audio duas, Qibla compass, and SHA-256 verified OTA updates.
+                </p>
+                <div class="project-links">
+                  <a class="link-primary" href="https://tavaf.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="openLive">Open live app ↗</a>
+                  <a class="link-secondary" href="https://github.com/strangerforge/refik-hac-umre" target="_blank" rel="noopener noreferrer" data-i18n="sourceCode">Source code</a>
+                </div>
+              </div>
+              <figure class="project-media">
+                <img src="./assets/previews/refik.webp" alt="Refik Hajj and Umrah companion app preview" loading="lazy" />
+              </figure>
+            </article>
+
+            <article class="project-row" data-kind="hub">
+              <div class="project-copy">
+                <div class="project-identity">
+                  <img src="./assets/icons/niyaz.png" width="44" height="44" alt="Niyaz icon" />
+                  <div>
+                    <h3 data-i18n="p4Title">Distraction-free daily prayer, Quran, and Qibla companion</h3>
+                    <p class="project-meta" data-i18n="p4Meta">Niyaz · Android APK · iOS IPA · Web PWA · Release hub</p>
+                  </div>
+                </div>
+                <p class="project-desc" data-i18n="p4Desc">
+                  Ad-free, tracking-free mobile companion built for reliable offline use anywhere. Combines daily prayer schedules, a 3D Qibla compass, Quran reader, smart tasbih, and curated supplications.
+                </p>
+                <div class="project-links">
+                  <a class="link-primary" href="https://niyaz-app.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="openLive">Open live app ↗</a>
+                  <a class="link-secondary" href="https://github.com/strangerforge/Niyaz/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="downloadReleases">APK &amp; IPA releases</a>
+                </div>
+              </div>
+              <figure class="project-media">
+                <img src="./assets/previews/niyaz.webp" alt="Niyaz mobile application screens" loading="lazy" />
+              </figure>
+            </article>
+
+            <article class="project-row" data-kind="hub">
+              <div class="project-copy">
+                <div class="project-identity">
+                  <img src="./assets/icons/aigunluk.png" width="44" height="44" alt="AI Günlük icon" />
+                  <div>
+                    <h3 data-i18n="p5Title">Autonomous AI signal radar and editorial briefings</h3>
+                    <p class="project-meta" data-i18n="p5Meta">AI Günlük · GitHub Actions Cron · Static PWA · Platform hub</p>
+                  </div>
+                </div>
+                <p class="project-desc" data-i18n="p5Desc">
+                  Automated 24/7 news pipeline monitoring global and Turkish AI releases, papers, and social discussions, extracting full articles into concise Turkish editorial briefings published to Vercel Edge.
+                </p>
+                <div class="project-links">
+                  <a class="link-primary" href="https://aigunluk.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="openLive">Open live app ↗</a>
+                  <a class="link-secondary" href="https://github.com/strangerforge/aigunluk" target="_blank" rel="noopener noreferrer" data-i18n="platformHub">Platform hub</a>
+                </div>
+              </div>
+              <figure class="project-media">
+                <img src="./assets/previews/aigunluk.webp" alt="AI Günlük editorial platform preview" loading="lazy" />
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section standards-section" id="standards" aria-labelledby="standardsTitle">
+        <div class="container">
+          <h2 id="standardsTitle" data-i18n="standardsTitle">Engineering standards</h2>
+          <div class="standards-grid">
+            <div class="standard-item">
+              <h3 data-i18n="s1Title">Local-first by default</h3>
+              <p data-i18n="s1Desc">
+                User documents, notes, and personal history stay on the device in inspectable formats like Markdown, JSON, and client-side storage without mandatory accounts or cloud lock-in.
+              </p>
+            </div>
+            <div class="standard-item">
+              <h3 data-i18n="s2Title">Minimal dependency surface</h3>
+              <p data-i18n="s2Desc">
+                Lean runtimes, stdlib-first Python architectures, strict TypeScript builds, and pinned CI workflows keep software predictable, auditable, and resilient years after release.
+              </p>
+            </div>
+            <div class="standard-item">
+              <h3 data-i18n="s3Title">Security and verification gates</h3>
+              <p data-i18n="s3Desc">
+                Automated test suites, strict CSP headers, metadata stripping, path jails, and SHA-256 integrity checks guard every release before it reaches users.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note" data-i18n="footerNote">Stranger (@strangerforge) · Independent software builder</p>
+        <div class="footer-links">
+          <a href="https://github.com/strangerforge" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://pypi.org/project/engramkeep/" target="_blank" rel="noopener noreferrer">PyPI</a>
+          <a href="https://github.com/strangerforge/engramkeep/discussions" target="_blank" rel="noopener noreferrer" data-i18n="discussions">Discussions</a>
+          <a href="https://github.com/strangerforge/docfix/discussions" target="_blank" rel="noopener noreferrer">DocFix Discussions</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
