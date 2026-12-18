@@ -49,6 +49,8 @@ const COPY = {
       "Automated test suites, strict CSP headers, metadata stripping, path jails, and SHA-256 integrity checks guard every release before it reaches users.",
     footerNote: "Stranger (@strangerforge) · Independent software builder",
     discussions: "Discussions",
+    pypiPackage: "PyPI package",
+    docfixDiscussions: "DocFix Discussions",
   },
   tr: {
     navWork: "Projeler",
@@ -100,6 +102,8 @@ const COPY = {
       "Otomatik test paketleri, katı CSP başlıkları, üstveri temizliği, yol güvenliği ve SHA-256 bütünlük kontrolleri her sürümü kullanıcıya ulaşmadan önce doğrular.",
     footerNote: "Stranger (@strangerforge) · Bağımsız yazılım geliştirici",
     discussions: "Tartışmalar",
+    pypiPackage: "PyPI paketi",
+    docfixDiscussions: "DocFix Tartışmaları",
   },
 };
 
@@ -158,7 +162,7 @@ function applyTheme(theme) {
 
 // Header scroll separation
 function onScroll() {
-  header.classList.toggle("is-scrolled", window.scrollY > 18);
+  header.classList.toggle("is-scrolled", window.scrollY > 4);
 }
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
